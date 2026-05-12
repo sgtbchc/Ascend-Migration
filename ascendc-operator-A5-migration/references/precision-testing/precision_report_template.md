@@ -3,7 +3,7 @@
 **算子名称**: {{OP_NAME}}
 **公式**: {{OP_FORMULA}}
 **测试平台**: Ascend 950
-**调用接口**: aclnn（{{ACLLNN_CALL_EXPR}}）
+**调用接口**: torch.ops.npu（{{NPU_CALL_EXPR}}）
 **参考基线**: PyTorch CPU `{{CPU_REF_EXPR}}` (float32 计算后转目标 dtype)
 **支持的 dtype**: {{SUPPORTED_DTYPES_STR}}
 **精度标准**: 生态算子开源精度标准（MERE/MARE）
